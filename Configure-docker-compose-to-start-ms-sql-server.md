@@ -1,5 +1,5 @@
 To start MsSql in docker create .yml file like this:
-` version: '3.5'`
+``` version: '3.5'
 
 services:
 
@@ -14,9 +14,9 @@ networks:
   NETWORK_NAME:
     name: NETWORK_NAME_NETWORK
 
-`
+```
 As the next step configure overrides for your environment. For exampe, local overrides would seemed next:
-`version: '3.5'
+```version: '3.5'
 
 services:
 
@@ -34,4 +34,4 @@ services:
     ports:
       (list of used ports)
       - "11111:11111"
-`
+```
